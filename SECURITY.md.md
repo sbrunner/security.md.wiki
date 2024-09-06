@@ -11,7 +11,7 @@ Some additional column can be added, and the order is not relevant.
 
 This is needed because we use the information from this file in some tools like the publishing and the auditing.
 
-You can use `security-md-validate` to check your file.
+You can use `security-md` to check your file.
 
 Simple example:
 ```md
